@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hawkeye-apps.github.io/sitemap.xml
