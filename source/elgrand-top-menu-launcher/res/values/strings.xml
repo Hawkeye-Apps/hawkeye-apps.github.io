@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recents_desc">Lets the RECENT button on the Apps screen open Android\'s recent-apps view, the same as a recents key on a remote. It reads nothing on screen and does nothing else.</string>
+</resources>
