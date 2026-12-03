@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E51 OBD Reader – engine data and trip computer for the Nissan Elgrand E51 | Nissan Elgrand E51 OEM+ Apps</title>
+<meta name="description" content="Free Android OBD app for the Nissan Elgrand E51. It reads live engine data through a cheap ELM327 Wi-Fi or Bluetooth dongle, the way Nissan's own tools do, and adds a GPS trip computer and a snow pull-away screen. APK and source.">
+<link rel="canonical" href="https://hawkeye-apps.github.io/obd-reader.html">
+<meta name="theme-color" content="#0d0b09">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nissan Elgrand E51 OEM+ Apps">
+<meta property="og:title" content="E51 OBD Reader – engine data and trip computer for the Nissan Elgrand E51">
+<meta property="og:description" content="Free Android OBD app for the Nissan Elgrand E51. It reads live engine data through a cheap ELM327 Wi-Fi or Bluetooth dongle, the way Nissan's own tools do, and adds a GPS trip computer and a snow pull-away screen. APK and source.">
+<meta property="og:url" content="https://hawkeye-apps.github.io/obd-reader.html">
+<meta property="og:image" content="https://hawkeye-apps.github.io/img/obd/obd-dash-1.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="E51 OBD Reader's DASH screen: speedometer, rpm and coolant gauges in the E51's factory style">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"E51 OBD Reader","applicationCategory":"UtilitiesApplication","operatingSystem":"Android 8.0 or later","softwareVersion":"1.16","fileSize":"373 KB","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"description":"Android OBD app for the Nissan Elgrand E51. Reads live engine data from the E51's ECU over KWP2000 on the K-line through an ELM327 Wi-Fi or Bluetooth dongle, with a GPS trip computer and a snow pull-away screen.","downloadUrl":"https://hawkeye-apps.github.io/downloads/E51-OBD-Reader-v1.16.apk","screenshot":"https://hawkeye-apps.github.io/img/obd/obd-dash-1.jpg","license":"https://opensource.org/licenses/MIT"}
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">Nissan Elgrand E51 OEM+ Apps<small>Factory-style apps for the Nissan Elgrand E51</small></a>
+    <nav><a href="./#top-menu">Top Menu Launcher</a><a href="setup.html">Set-up guide</a><a href="obd-reader.html" class="on">OBD Reader</a><a href="./#other-apps">Other apps</a><a href="./#about">About</a></nav>
+  </div>
+</header>
+
+<main class="wrap" id="obd-reader">
+  <section class="hero">
+    <div class="kicker">エンジン診断 · Nissan Elgrand E51 · OBD</div>
+    <h1>E51 OBD Reader</h1>
+    <p class="lead">Engine data and trip computer for the Nissan Elgrand E51.</p>
+    <p class="lead">Most OBD apps can't read a JDM Elgrand, because its engine computer doesn't answer standard OBD-II requests. E51 OBD Reader talks to it the way Nissan's own diagnostic tools (Consult) do, using KWP2000 on the K-line, through an ordinary ELM327-type dongle. It runs on your Android head unit and shows live engine data on factory-style screens.</p>
+    <div class="btns">
+      <a class="btn primary" href="downloads/E51-OBD-Reader-v1.16.apk" download>Download APK · v1.16</a>
+      <a class="btn" href="https://github.com/Hawkeye-Apps/hawkeye-apps.github.io/tree/main/source/e51-obd-reader">Source code</a>
+      <a class="btn" href="downloads/E51-OBD-Reader-Setup-Guide-v1.16.pdf">Set-up guide (PDF)</a>
+    </div>
+    <p class="meta">About 380 KB · Android 8.0 or later · free and open source (MIT) · <a href="downloads/E51-OBD-Reader-Source-v1.16.zip">source zip</a></p>
+    <div class="note"><strong>Please read:</strong> Built and tested on one van: a petrol E51 (VQ35), a Pumpkin PX5 head unit (Android 10, 1024 × 600) and a Wi-Fi ELM327 dongle. Other E51s, engines and head units may need changes, and diesel isn't supported yet. It only reads data, except Idle Learn, which asks first. Set it up while parked, not while driving, and use it at your own risk. The source is here if you want to change it.</div>
+  </section>
+
+  <div class="grid2">
+    <figure><img class="shot" src="img/obd/obd-dash-1.jpg" width="1024" height="600" alt="DASH 1 screen: speedometer reading 19 mph, rpm bar at 700 rpm and coolant bar at 75 °C, in the E51's factory style"><figcaption>DASH 1: speed, revs and coolant, in the style of the E51's own cluster</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-trip.jpg" width="1024" height="600" alt="TRIP screen: trip computer showing economy, distance, times and speeds for this trip, trip 1, trip 2, week and month"><figcaption>TRIP: trip computer with this trip, trips 1 and 2, week and month</figcaption></figure>
+  </div>
+
+  <div class="oem"><h2>What it does</h2><span class="jp">機能</span><span class="rules"></span></div>
+  <div class="grid2">
+    <div class="card"><h3>Live engine data</h3><p>Speed, rpm, coolant, battery, load, air flow, timing, injectors, O2 sensors, fuel trims for both banks, and every reading the ECU offers.</p></div>
+    <div class="card"><h3>Trip computer</h3><p>This trip, trip 1, trip 2, week and month. It shows economy, distance, driving and stopped time, and average, top and lowest speed. It records from GPS in the background whenever the head unit is on.</p></div>
+    <div class="card"><h3>Speed fix for imported vans</h3><p>With a mph converter fitted, the ECU's speed can read well off. The app learns the correction from GPS. It shows mph or km/h.</p></div>
+    <div class="card"><h3>Idle tools</h3><p>An idle steadiness view, and Nissan's Idle Air Volume Learn, which checks conditions live and asks before it starts.</p></div>
+    <div class="card"><h3>Switches</h3><p>Brake, A/C, fans, park / neutral, Snow and more, shown live.</p></div>
+    <div class="card"><h3>SNOW 雪道 screen</h3><p>Press the E51's Snow switch and it pops up. The wheels turn green, amber or red as you pull away, to warn of wheelspin before you feel it. A DEMO button shows how it looks.</p></div>
+    <div class="card"><h3>Logs</h3><p>Every connection writes a full command log, and you can record readings to CSV.</p></div>
+  </div>
+
+  <div class="oem"><h2>How it connects</h2><span class="jp">接続</span><span class="rules"></span></div>
+  <div class="grid2">
+    <div class="card"><h3>Wi-Fi dongle</h3><p>What the developer uses: the usual ELM327 Wi-Fi dongle with its own network (for example <em>WiFi_OBDII</em>, 192.168.0.10:35000). Tap the light and the head unit moves onto the dongle's network; stop, and it goes back to your normal Wi-Fi or hotspot. The light turns <strong>blue</strong> when the dongle is in range, so you can tell if it has switched itself off.</p></div>
+    <div class="card"><h3>Bluetooth dongle</h3><p>Pair it in the head unit's Bluetooth settings, choose it in the app, and run <span class="ui">BT CHECK</span>. It tells you whether the dongle can talk to the E51. Both classic Bluetooth and Bluetooth LE dongles are supported, and Wi-Fi is left alone. <em>Not yet confirmed with a working Bluetooth dongle: reports welcome.</em></p></div>
+  </div>
+  <div class="note"><strong>What dongle you need:</strong> an ELM327-type OBD dongle that supports <strong>ISO 14230-4 KWP fast init</strong> (the <code>ATFI</code> command). Many very cheap "v2.1" copy dongles don't, and no app can make them talk to the E51. BT CHECK and the log will show "ATFI → ?" if yours is one of them. Buy from a seller who lists ISO 14230 / KWP2000 fast init support.</div>
+
+  <div class="oem"><h2>Light and private</h2><span class="jp">安心</span><span class="rules"></span></div>
+  <div class="grid3">
+    <div class="plate"><h3>Lightweight</h3><p>About 380 KB. No account, no adverts, no tracking.</p></div>
+    <div class="plate"><h3>Stays on the head unit</h3><p>It talks only to the dongle. Logs, trips and settings stay on the head unit. Location is used for the trip computer and the day / night colours only, and is never sent anywhere.</p></div>
+    <div class="plate"><h3>Free and open source</h3><p>MIT licence. No Play Store or Google services needed.</p></div>
+  </div>
+
+  <div class="oem"><h2>What you need</h2><span class="jp">準備</span><span class="rules"></span></div>
+  <ul class="ticks">
+    <li>An Android head unit or tablet, Android 8.0 or later, ideally 1024 × 600 landscape.</li>
+    <li>The dongle above, in the OBD port under the dash.</li>
+    <li>Install the APK from file. No Play Store or Google services needed.</li>
+  </ul>
+
+  <div class="oem"><h2>Screenshots</h2><span class="jp">画面</span><span class="rules"></span></div>
+  <p><em>Rendered from the app itself. Readings come from a test dongle, not a real van.</em></p>
+  <div class="grid2">
+    <figure><img class="shot" src="img/obd/obd-dash-2.jpg" width="1024" height="600" loading="lazy" alt="DASH 2 screen with battery voltage, fuel economy and engine load gauges"><figcaption>DASH 2: battery, economy and engine load</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-gauges.jpg" width="1024" height="600" loading="lazy" alt="GAUGES screen with nine round dials showing different engine readings"><figcaption>GAUGES: nine dials. Tap one to choose what it shows</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-trends.jpg" width="1024" height="600" loading="lazy" alt="TRENDS screen with line graphs of engine readings over the last 60 seconds"><figcaption>TRENDS: the last 60 seconds as graphs</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-fuelling.jpg" width="1024" height="600" loading="lazy" alt="FUELLING screen comparing bank 1 and bank 2: A/F alpha, O2 sensors, injector and cam readings"><figcaption>FUELLING: both banks side by side</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-idle.jpg" width="1024" height="600" loading="lazy" alt="IDLE screen showing idle steadiness and the Idle Air Volume Learn controls"><figcaption>IDLE: idle steadiness and Nissan's Idle Learn</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-switches.jpg" width="1024" height="600" loading="lazy" alt="SWITCHES screen listing live on and off states for brake, A/C, fans, park / neutral and Snow"><figcaption>SWITCHES: live switch states</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-all-data.jpg" width="1024" height="600" loading="lazy" alt="ALL DATA screen with a scrolling list of every reading the ECU answers"><figcaption>ALL DATA: every reading the ECU answers</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-connection-blue.jpg" width="1024" height="600" loading="lazy" alt="CONNECTION screen with the blue light showing the Wi-Fi dongle is in range"><figcaption>Blue light: the Wi-Fi dongle is in range</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-connection-live.jpg" width="1024" height="600" loading="lazy" alt="CONNECTION screen, live: Wi-Fi joined, dongle found, ECU woken by K-line fast init and identified as 23710-WL00C"><figcaption>CONNECTION: live, with the ECU identified</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-settings-bluetooth.jpg" width="1024" height="600" loading="lazy" alt="Settings screen with a Bluetooth dongle chosen as the dongle type"><figcaption>Settings: Bluetooth dongle chosen</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-bt-check.jpg" width="1024" height="600" loading="lazy" alt="BT CHECK results: head unit Bluetooth, dongle link, ELM327 chip and Nissan commands all ticked"><figcaption>BT CHECK: testing a Bluetooth dongle (example result)</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-snow-grip.jpg" width="1024" height="600" loading="lazy" alt="SNOW screen with the van's wheels shown green: gentle throttle with grip"><figcaption>SNOW 雪道: green, gentle throttle with grip</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-snow-ease-off.jpg" width="1024" height="600" loading="lazy" alt="SNOW screen with the wheels shown amber: ease off the throttle"><figcaption>SNOW: amber, ease off</figcaption></figure>
+    <figure><img class="shot" src="img/obd/obd-snow-wheelspin.jpg" width="1024" height="600" loading="lazy" alt="SNOW screen with the rear wheels shown red: rear wheelspin"><figcaption>SNOW: red, rear wheelspin</figcaption></figure>
+  </div>
+
+  <div class="oem" id="setup"><h2>Set-up in brief</h2><span class="jp">セットアップ</span><span class="rules"></span></div>
+  <p>The <a href="downloads/E51-OBD-Reader-Setup-Guide-v1.16.pdf">set-up guide (PDF)</a> has the full steps with screenshots. In short:</p>
+  <ol class="steps">
+    <li>Install the APK on the head unit from a USB stick or a downloader app, and allow it to install from that source.</li>
+    <li>Plug the dongle into the OBD port under the dash and turn the ignition on.</li>
+    <li>In the app's settings, choose <span class="ui">Wi-Fi</span> or <span class="ui">Bluetooth</span> as the dongle type. For Bluetooth, pair the dongle in the head unit's Bluetooth settings first, then run <span class="ui">BT CHECK</span>.</li>
+    <li>Tap the light. Red means not connected, blue means the Wi-Fi dongle is in range, amber means connecting, and green means live.</li>
+    <li>Allow location if you want the trip computer and the day / night colours.</li>
+  </ol>
+  <p><a class="btn" href="downloads/E51-OBD-Reader-Setup-Guide-v1.16.pdf">Read the set-up guide (PDF)</a></p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Nissan Elgrand E51 OEM+ Apps · <a href="https://github.com/Hawkeye-Apps">Hawkeye-Apps on GitHub</a> · Code under the <a href="LICENSE">MIT licence</a> · Font: M+ 1p (SIL Open Font Licence)</p>
+    <p>Nissan and Elgrand are trademarks of Nissan. This is an independent hobby project. It isn't affiliated with or endorsed by Nissan. Don't operate screens while driving.</p>
+  </div>
+</footer>
+</body>
+</html>

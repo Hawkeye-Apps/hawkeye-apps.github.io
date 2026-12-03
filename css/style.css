@@ -18,7 +18,7 @@ a:hover{color:#ffd0a0}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
 .brand{font-weight:700;letter-spacing:.05em;color:var(--amber);text-decoration:none;text-transform:uppercase;font-size:15px}
 .brand small{display:block;color:var(--dim);font-weight:400;letter-spacing:.02em;text-transform:none;font-size:12px}
-nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:15px}
+nav a{color:var(--text);text-decoration:none;margin-left:18px;font-size:15px;white-space:nowrap}
 nav a:hover,nav a.on{color:var(--amber)}
 
 /* OEM-style ruled heading */
@@ -26,6 +26,7 @@ nav a:hover,nav a.on{color:var(--amber)}
 .oem h2{margin:0;font-size:26px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--amber);white-space:nowrap}
 .oem .jp{color:var(--amber2);font-weight:700;font-size:20px;white-space:nowrap}
 .oem .rules{flex:1;height:30px;background:repeating-linear-gradient(to bottom,var(--rule) 0 2px,transparent 2px 7px);opacity:.85;min-width:40px}
+@media (max-width:480px){.oem h2{font-size:21px;white-space:normal}.oem .jp{font-size:16px}.oem .rules{min-width:24px}}
 
 /* hero */
 .hero{padding:44px 0 8px}

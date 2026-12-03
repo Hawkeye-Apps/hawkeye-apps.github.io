@@ -18,6 +18,15 @@ Lightweight (under 400 KB), no account, no ads, no tracking, no Google services 
 
 The app is plain Java with no Gradle. You need `aapt2`, an Android platform `android.jar` (API 30 or later), `dx` and a JDK, laid out as in `build.sh` (`~/tools`). Run `./build.sh`. The first build creates your own signing key (`elg.keystore`), so your build won't install over the downloaded APK without uninstalling it first.
 
+## E51 OBD Reader (v1.16)
+
+Live engine data, a GPS trip computer and a snow pull-away screen for the E51, read from the engine ECU the way Nissan's own tools do (KWP2000 on the K-line) through an ELM327 Wi-Fi or Bluetooth dongle. Android 8.0 or later; built and tested on a petrol E51 (VQ35) with a Pumpkin PX5 head unit. Diesel isn't supported.
+
+- Page: https://hawkeye-apps.github.io/obd-reader.html
+- Download: [`downloads/E51-OBD-Reader-v1.16.apk`](downloads/E51-OBD-Reader-v1.16.apk)
+- Set-up guide: [`downloads/E51-OBD-Reader-Setup-Guide-v1.16.pdf`](downloads/E51-OBD-Reader-Setup-Guide-v1.16.pdf)
+- Source: [`source/e51-obd-reader`](source/e51-obd-reader)
+
 ## Licence
 
 MIT (see `LICENSE`). Fonts: M+ 1p, SIL Open Font License 1.1.
